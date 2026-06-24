@@ -21,8 +21,8 @@ if not api_key:
     st.stop()
 
 client = OpenAI(api_key=api_key, base_url=API_ENDPOINT)
-MODEL_STEP1 = "gpt-4.1"
-MODEL_STEP2 = "gpt-4.1"
+MODEL_STEP1 = "gpt-5.1"
+MODEL_STEP2 = "gpt-5.1"
 
 # Token tracking
 token_usage = {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}
