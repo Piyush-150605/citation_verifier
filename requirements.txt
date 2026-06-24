@@ -1,0 +1,6 @@
+flask
+streamlit
+streamlit-pdf-viewer
+openai
+pymupdf
+python-dotenv
